@@ -1,0 +1,7 @@
+Player: player
+Codes Deciphered: 0
+Codes Attempted: 0
+Total Bulls: 0
+Total Cows: 0
+Total Guesses: 0
+Accuracy: 0.00%

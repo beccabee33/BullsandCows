@@ -1,0 +1,7 @@
+Player: Skye
+Codes Deciphered: 3
+Codes Attempted: 5
+Total Bulls: 82
+Total Cows: 195
+Total Guesses: 21
+Accuracy: 329.76%

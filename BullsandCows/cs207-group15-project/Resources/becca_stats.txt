@@ -1,0 +1,7 @@
+Player: becca
+Codes Deciphered: 4
+Codes Attempted: 4
+Total Bulls: 42
+Total Cows: 19
+Total Guesses: 10
+Accuracy: 76.25%

@@ -1,0 +1,7 @@
+Player: TestPlayer
+Codes Deciphered: 0
+Codes Attempted: 1
+Total Bulls: 0
+Total Cows: 8
+Total Guesses: 1
+Accuracy: 100.00%

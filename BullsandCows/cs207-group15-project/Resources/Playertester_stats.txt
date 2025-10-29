@@ -1,0 +1,7 @@
+Player: Playertester
+Codes Deciphered: 0
+Codes Attempted: 1
+Total Bulls: 9
+Total Cows: 46
+Total Guesses: 2
+Accuracy: 687.50%
